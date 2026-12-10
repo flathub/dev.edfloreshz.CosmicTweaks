@@ -39,7 +39,7 @@
         {
           "type": "git",
           "url": "https://github.com/cosmic-utils/tweaks.git",
-          "commit": "f9f2f13fb76983c10b898340a7687ceafb77c7a0"
+          "commit": "308f025c224b2a7d18114be4dd1fcb20f0f15f87"
         },
         "cargo-sources.json"
       ]
